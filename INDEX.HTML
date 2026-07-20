@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tithi Resume</title>
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+    font-family:Arial, sans-serif;
+    background:#ffe6f2;
+    color:#333;
+}
+/* Header */
+header{
+    background:#ff69b4;
+    color:white;
+    text-align:center;
+    padding:40px;
+}
+header h1{
+    font-size:45px;
+}
+/* Navigation */
+nav{
+    background:#d63384;
+    text-align:center;
+    padding:15px;
+}
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-size:18px;
+}
+nav a:hover{
+    color:#ffe6f2;
+}
+/* Sections */
+section{
+    width:80%;
+    margin:30px auto;
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 0 15px #ffb6d9;
+}
+h2{
+    color:#d63384;
+    margin-bottom:15px;
+}
+/* Education Table */
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+table,th,td{
+    border:2px solid #ff69b4;
+}
+th,td{
+    padding:12px;
+    text-align:center;
+}
+/* Skills */
+.skills span{
+    display:inline-block;
+    background:#ff69b4;
+    color:white;
+    padding:10px 15px;
+    margin:5px;
+    border-radius:20px;
+}
+/* Projects */
+.card{
+    background:#ffe6f2;
+    padding:15px;
+    margin:15px 0;
+    border-radius:10px;
+}
+/* Footer */
+footer{
+    background:#d63384;
+    color:white;
+    text-align:center;
+    padding:20px;
+
+}
+/* Mobile Responsive */
+@media(max-width:600px){
+
+    section{
+        width:90%;
+    }
+    nav a{
+        display:block;
+        margin:10px;
+    }
+}
+</style>
+</head>
+<body>
+<header>
+<h1>Tithi</h1>
+<p>Computer Science Student | Web Developer</p>
+</header>
+<nav>
+<a href="#about">About</a>
+<a href="#education">Education</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+<section id="about">
+<h2>About Me</h2>
+<p>
+I am a passionate Computer Science student interested in
+web development, programming and learning new technologies.
+I enjoy creating responsive and user-friendly websites.
+</p>
+</section>
+<section id="education">
+<h2>Education</h2>
+<table>
+<tr>
+<th>Qualification</th>
+<th>Institution</th>
+<th>Year</th>
+</tr>
+<tr>
+<td>B.Tech Computer Science</td>
+<td>ABC College</td>
+<td>2026</td>
+</tr>
+<tr>
+<td>Higher Secondary</td>
+<td>XYZ School</td>
+<td>2022</td>
+</tr>
+</table>
+</section>
+<section id="skills">
+<h2>Skills</h2>
+<div class="skills">
+<span>HTML</span>
+<span>CSS</span>
+<span>JavaScript</span>
+<span>Bootstrap</span>
+<span>GitHub</span>
+</div>
+</section>
+<section id="projects">
+<h2>Projects</h2>
+<div class="card">
+<h3>College Homepage</h3>
+<p>
+Created a responsive college website using Bootstrap
+and deployed it using GitHub Pages.
+</p>
+</div>
+<div class="card">
+<h3>Resume Website</h3>
+<p>
+Created a personal resume website using HTML and CSS.
+</p>
+</div>
+</section>
+<section id="contact">
+<h2>Contact</h2>
+<p>Email: tithi@example.com</p>
+<p>GitHub: github.com/tithi931</p>
+<p>Location: India</p>
+</section>
+<footer>
+<p>
+2026 Tithi | Personal Resume Website
+</p>
+</footer>
+</body>
+</html>
